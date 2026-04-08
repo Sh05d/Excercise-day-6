@@ -7,6 +7,8 @@ public class Main {
     static void main() {
         Scanner scanner = new Scanner(System.in);
 
+        //   Code after update 
+
         // Question 1
         int[] integers_Q1 = {50, -20, 0, 30, 40, 60, 10};
         if (integers_Q1[0] == integers_Q1[integers_Q1.length - 1])
@@ -41,12 +43,15 @@ public class Main {
         System.out.println("\nOutput Q3: Larger value between first and last element : " + larger);
 
 
-        // Question 4
+        // Question 4 after update
         int[] array_Q4 = {20, 30, 40};
         int[] newArray = new int[array_Q4.length];
 
-        for (int i = 0; i < array_Q4.length; i++) {
-            newArray[i] = array_Q4[array_Q4.length - 1 - i];
+        newArray[newArray.length-1] = array_Q4[0];
+        newArray[0] = array_Q4[array_Q4.length-1];
+
+        for (int i = 1; i < array_Q4.length-1; i++) {
+            newArray[i] = array_Q4[i];
         }
 
         System.out.print("Output Q4: New array after swapping the first and last elements: ");
